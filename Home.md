@@ -12,4 +12,4 @@ Welcome to the un-partner-portal wiki!
 - [Frontend Architecture](https://docs.google.com/document/d/1yCPchC3wNr8vGs8_O-zJ-UQPPx7lIpPCQTOo5xATxic/edit)
 
 ## Design
-- [Style Guide](https://drive.google.com/drive/u/0/folders/0B_xuNFtW-f8wUEsySzFKV0JWQmM)
+- [Style Guide](https://drive.google.com/file/d/0B_xuNFtW-f8wVHJsSUJIcHBwTkU/view?usp=sharing)
