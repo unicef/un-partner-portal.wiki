@@ -18,5 +18,5 @@ Welcome to the un-partner-portal wiki!
 - [Style Guide](https://drive.google.com/file/d/0B_xuNFtW-f8wVHJsSUJIcHBwTkU/view?usp=sharing)
 
 ## Misc./Supporting
-- [Profile Field Specifications](https://docs.google.com/spreadsheets/d/1dpBECNT5eMwMB5PkV0SlaxULV7IlnACRyRM0IiI7bh0/edit?usp=sharing)
+- [Field Specifications](https://docs.google.com/spreadsheets/d/1dpBECNT5eMwMB5PkV0SlaxULV7IlnACRyRM0IiI7bh0/edit?usp=sharing)
 - [CFEI Ordering / Filters](https://docs.google.com/spreadsheets/d/1zIjLAzsn0juD4Vq7So_PbzsJLlc6VCFTFHCnzui3Pqg/edit#gid=0)
