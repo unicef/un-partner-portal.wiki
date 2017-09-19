@@ -1,5 +1,8 @@
 Welcome to the un-partner-portal wiki!
 
+## Requirements/Specifications
+[UNPP Specification Document](https://docs.google.com/document/d/1Xzx9Vhr44awApQ70WtLGYdudktbPl8uTUAKPxdFKx4k/edit?usp=sharing)
+
 
 ## Wireframes/Screens
 - [Agency Screens](https://projects.invisionapp.com/share/XYCP55TJQ#/screens/244894751)
@@ -13,3 +16,7 @@ Welcome to the un-partner-portal wiki!
 
 ## Design
 - [Style Guide](https://drive.google.com/file/d/0B_xuNFtW-f8wVHJsSUJIcHBwTkU/view?usp=sharing)
+
+## Misc./Supporting
+- [Profile Field Specifications](https://docs.google.com/spreadsheets/d/1dpBECNT5eMwMB5PkV0SlaxULV7IlnACRyRM0IiI7bh0/edit?usp=sharing)
+- [CFEI Ordering / Filters](https://docs.google.com/spreadsheets/d/1zIjLAzsn0juD4Vq7So_PbzsJLlc6VCFTFHCnzui3Pqg/edit#gid=0)
