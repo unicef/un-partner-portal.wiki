@@ -1,7 +1,7 @@
 Welcome to the un-partner-portal wiki!
 
 ## Requirements/Specifications
-[UNPP Specification Document](https://docs.google.com/document/d/1Xzx9Vhr44awApQ70WtLGYdudktbPl8uTUAKPxdFKx4k/edit?usp=sharing)
+- [UNPP Specification Document](https://docs.google.com/document/d/1Xzx9Vhr44awApQ70WtLGYdudktbPl8uTUAKPxdFKx4k/edit?usp=sharing)
 
 
 ## Wireframes/Screens
